@@ -100,7 +100,7 @@ const ppfPackages = [
   {
     name: 'Full Front End',
     tag: 'Most Popular',
-    desc: 'Front bumper, headlights, partial hood & fenders — the highest-impact zones on any road.',
+    desc: 'Front bumper, headlights, full hood & fenders — the highest-impact zones on any road.',
   },
   {
     name: 'Track Pack',
