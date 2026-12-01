@@ -11,7 +11,7 @@ const galleryImages = [
   '/images/gallery/IMG_7887.jpeg',
   '/images/gallery/IMG_8058.jpeg',
   '/images/gallery/IMG_8433.jpeg',
-  '/images/gallery/IMG_8556.jpeg',
+  '/images/gallery/IMG_8556.jpeg',h
   '/images/gallery/IMG_8707.jpeg',
 ]
 
