@@ -565,6 +565,11 @@ export default function Home() {
                 <div className="zd-about-cred"><span className="zd-about-cred__k">Gtechniq</span><span className="zd-about-cred__v">Crystal Serum Ultra Accredited</span></div>
                 <div className="zd-about-cred"><span className="zd-about-cred__k">17+ Years</span><span className="zd-about-cred__v">Motorsport-honed experience</span></div>
               </div>
+              <div style={{ marginTop: '28px', display: 'flex', justifyContent: 'center' }}>
+                <a href="https://certifiedprofessionaldetailers.com" target="_blank" rel="noopener noreferrer" title="CCI Certified Pro Installer — Verified">
+                  <Image src="/images/cci-pro-installer-badge.png" alt="CCI Certified Pro Installer" width={130} height={130} />
+                </a>
+              </div>
             </aside>
           </div>
 
