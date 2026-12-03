@@ -104,7 +104,7 @@ const ppfPackages = [
   },
   {
     name: 'Track Pack',
-    tag: 'Maximum Coverage',
+    tag: 'Track Ready',
     desc: 'Full Hood, Front Fenders, Bumper, Mirrors, Headlights, A Pillar & 1/4 Roof, Rocker Panels — Track focused protection for the most capable vehicle.',
   },
   {

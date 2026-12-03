@@ -35,7 +35,7 @@ const sections = [
       },
       {
         q: 'Which PPF packages do you install?',
-        a: 'Three XPEL tiers: Track Pack (front bumper + headlights + mirrors), Shield (full front end — bumper, hood, fenders, mirrors, headlights, A-pillars), and Armor (full vehicle, every painted panel). All use XPEL Ultimate Plus self-healing film with computer-cut templates and a 10-year manufacturer warranty.',
+        a: 'Three XPEL packages: Full Front End (full hood, front fenders, bumper, mirrors, headlights) — our most popular; Track Pack (everything in Full Front End plus A-pillars & 1/4 roof and rocker panels); and Full Vehicle (every painted panel). All use XPEL Ultimate Plus self-healing film with computer-cut templates and a 10-year manufacturer warranty.',
       },
       {
         q: 'What warranties come with my install?',
