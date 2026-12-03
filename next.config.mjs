@@ -58,6 +58,10 @@ const nextConfig = {
       { source: '/zero-defects-intro', destination: '/paint-correction', permanent: true },
       { source: '/xpel', destination: '/paint-protection-film', permanent: true },
       { source: '/gtechniq', destination: '/ceramic-coating', permanent: true },
+      // Old URLs still getting visits per Google Analytics (Dec 2026)
+      { source: '/ppf', destination: '/paint-protection-film', permanent: true },
+      { source: '/glassparency', destination: '/ceramic-coating', permanent: true },
+      { source: '/zero-defects-paint-correction', destination: '/paint-correction', permanent: true },
       { source: '/gtechniq-intro', destination: '/ceramic-coating', permanent: true },
       { source: '/bmw-z8', destination: '/gallery', permanent: true },
       { source: '/recent-projects', destination: '/gallery', permanent: true },
