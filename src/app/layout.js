@@ -27,7 +27,7 @@ const jsonLd = [
     '@type': ['LocalBusiness', 'AutoBodyShop'],
     name: 'Zero Defects ATL',
     description:
-      'Gtechniq Crystal Serum Ultra accredited & XPEL authorized installer in Braselton, GA. Ceramic coatings, paint protection film, and paint correction.',
+      'Gtechniq Crystal Serum Ultra accredited, XPEL authorized and CCI certified installer in Braselton, GA. Ceramic coatings, XPEL paint protection film (PPF), and paint correction for exotic, luxury and performance vehicles across Northeast Atlanta.',
     url: siteUrl,
     telephone: '+14044063355',
     image: `${siteUrl}/images/gallery/IMG_9517.jpeg`,
@@ -90,10 +90,116 @@ const jsonLd = [
       '@type': 'OfferCatalog',
       name: 'Paint Protection & Ceramic Coating Services',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Ceramic Coating' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Paint Protection Film (PPF)' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Paint Correction' } },
+        {
+          '@type': 'OfferCatalog',
+          name: 'Ceramic Coating',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Gtechniq Crystal Serum Ultra Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description:
+                  'Dual-layer 10H/7H ceramic coating for paint, glass, wheels, calipers and trim. Includes wash, decontamination, clay bar and paint correction. 9-year warranty.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 1500,
+                maxPrice: 2000,
+                priceCurrency: 'USD',
+                description: 'Small cars $1,500 · Medium $1,750 · Large $2,000',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'CCI Revolution Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels. Call for pricing.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'CCI Advance Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description: 'Best-value ceramic coating — 3–5 years of protection with high gloss and a slick finish. Call for pricing.',
+              },
+            },
+          ],
+        },
+        {
+          '@type': 'OfferCatalog',
+          name: 'Paint Protection Film (XPEL)',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'XPEL PPF — Full Front End',
+                url: `${siteUrl}/paint-protection-film`,
+                description:
+                  'Full hood, front fenders, bumper, mirrors, headlights. Our most popular package — shields all major impact areas from rock chips and road rash. XPEL Ultimate Plus or Stealth, 10-year warranty. Call for pricing.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'XPEL PPF — Track Pack',
+                url: `${siteUrl}/paint-protection-film`,
+                description:
+                  'Full hood, front fenders, bumper, mirrors, headlights, A-pillars & 1/4 roof, rocker panels. Track-focused protection for the most capable vehicles. 10-year warranty. Call for pricing.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'XPEL PPF — Full Vehicle',
+                url: `${siteUrl}/paint-protection-film`,
+                description:
+                  'Every painted panel covered in XPEL Ultimate Plus (gloss) or Stealth (matte) self-healing film. 10-year warranty. Call for pricing.',
+              },
+            },
+          ],
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Paint Correction',
+            url: `${siteUrl}/paint-correction`,
+            description: 'Multi-stage machine polishing that removes swirls, scratches, water spots and oxidation. Included with every Crystal Serum Ultra coating.',
+          },
+        },
       ],
+    },
+    hasCredential: [
+      { '@type': 'EducationalOccupationalCredential', name: 'Gtechniq Crystal Serum Ultra Accredited Installer' },
+      { '@type': 'EducationalOccupationalCredential', name: 'XPEL Authorized Installer' },
+      { '@type': 'EducationalOccupationalCredential', name: 'CCI Certified Pro Installer' },
+    ],
+    knowsAbout: [
+      'Ceramic coating',
+      'Paint protection film',
+      'XPEL Ultimate Plus',
+      'XPEL Stealth matte PPF',
+      'Gtechniq Crystal Serum Ultra',
+      'Paint correction',
+      'Exotic and performance car paint care',
+    ],
+    email: 'zerodefectsatl@gmail.com',
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: '+14044063355',
+      email: 'zerodefectsatl@gmail.com',
+      contactType: 'sales',
+      areaServed: 'US-GA',
+      availableLanguage: 'English',
     },
     priceRange: '$$$',
     sameAs: [

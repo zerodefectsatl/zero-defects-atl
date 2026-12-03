@@ -1,4 +1,22 @@
+# Search engines, AI search, and AI assistants are all welcome.
 User-agent: *
 Allow: /
+Disallow: /api/
+
+# AI assistants and AI search crawlers (explicitly allowed)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
 
 Sitemap: https://www.zerodefectsatl.com/sitemap.xml
+# AI-readable business summary: https://www.zerodefectsatl.com/llms.txt
