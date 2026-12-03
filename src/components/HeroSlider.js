@@ -6,7 +6,6 @@ import Image from 'next/image'
 const SLIDES = [
   { src: '/images/gallery/IMG_9306.jpeg', pos: '38% 72%', kb: 'kb-pullback',  dur: '6s', alt: 'White Corvette Z06 — ceramic coating by Zero Defects ATL, Braselton GA' },
   { src: '/images/gallery/IMG_8707.jpeg', pos: '50% 60%', kb: 'kb-panleft',   dur: '5s', alt: 'Red Ferrari 488 — paint protection film by Zero Defects ATL' },
-  { src: '/images/gallery/IMG_6130.jpeg', pos: '48% 62%', kb: 'kb-zoomin',    dur: '6s', alt: 'APEX GT4 custom art wrap — Zero Defects ATL' },
   { src: '/images/gallery/IMG_9219.jpeg', pos: '68% 72%', kb: 'kb-panright',  dur: '5s', alt: 'Grey Ferrari 296 — ceramic coating detail, Zero Defects ATL' },
   { src: '/images/gallery/IMG_7437.jpeg', pos: '58% 68%', kb: 'kb-diag1',     dur: '6s', alt: 'Matte black Audi R8 — PPF and ceramic coating, Zero Defects ATL' },
   { src: '/images/gallery/IMG_8433.jpeg', pos: '38% 64%', kb: 'kb-driftup',   dur: '5s', alt: 'Matte black Aston Martin — paint protection film by Zero Defects ATL' },
