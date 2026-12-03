@@ -11,7 +11,7 @@ const galleryImages = [
   '/images/gallery/IMG_7887.jpeg',
   '/images/gallery/IMG_8058.jpeg',
   '/images/gallery/IMG_8433.jpeg',
-  '/images/gallery/IMG_8556.jpeg',h
+  '/images/gallery/IMG_8556.jpeg',
   '/images/gallery/IMG_8707.jpeg',
 ]
 
@@ -100,12 +100,12 @@ const ppfPackages = [
   {
     name: 'Full Front End',
     tag: 'Most Popular',
-    desc: 'Front bumper, headlights, full hood & fenders — the highest-impact zones on any road.',
+    desc: 'Full Hood, Front Fenders, Bumper, Mirrors, Headlights — Our most popular package shields all major impact areas from rock chips and road rash.',
   },
   {
     name: 'Track Pack',
     tag: 'Maximum Coverage',
-    desc: 'Full hood, fenders, bumper, mirrors & headlights — maximum peace of mind for daily drivers.',
+    desc: 'Full Hood, Front Fenders, Bumper, Mirrors, Headlights, A Pillar & 1/4 Roof, Rocker Panels — Track focused protection for the most capable vehicle.',
   },
   {
     name: 'Full Vehicle',
