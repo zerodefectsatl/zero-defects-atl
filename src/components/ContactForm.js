@@ -11,6 +11,19 @@ const SERVICES = [
   'Not sure — need a consultation',
 ]
 
+// "How did you hear about us?" — tells us which channels (incl. AI assistants
+// like ChatGPT, which Analytics mostly can't see) actually bring customers.
+const SOURCES = [
+  'ChatGPT or another AI assistant',
+  'Google search',
+  'Google Maps / Google Business Profile',
+  'Instagram',
+  'Facebook',
+  'Friend or customer referral',
+  'Saw our work in person / at the track',
+  'Other',
+]
+
 const field = {
   fontFamily: 'var(--font-barlow-body), sans-serif',
   fontSize: '15px',
@@ -37,9 +50,18 @@ const label = {
   marginBottom: '8px',
 }
 
+const selectStyle = {
+  appearance: 'none',
+  cursor: 'pointer',
+  backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231a8fff' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")`,
+  backgroundRepeat: 'no-repeat',
+  backgroundPosition: 'right 16px center',
+  paddingRight: '40px',
+}
+
 export default function ContactForm() {
   const [form, setForm] = useState({
-    name: '', phone: '', email: '', vehicle: '', service: '', message: '',
+    name: '', phone: '', email: '', vehicle: '', service: '', source: '', message: '',
   })
   const [status, setStatus] = useState('idle')
   const [focused, setFocused] = useState(null)
@@ -64,9 +86,10 @@ export default function ContactForm() {
         track('generate_lead', {
           method: 'contact_form',
           service: form.service || 'not_specified',
+          lead_source: form.source || 'not_specified',
         })
         setStatus('sent')
-        setForm({ name: '', phone: '', email: '', vehicle: '', service: '', message: '' })
+        setForm({ name: '', phone: '', email: '', vehicle: '', service: '', source: '', message: '' })
       } else {
         setStatus('error')
       }
@@ -125,19 +148,26 @@ export default function ContactForm() {
           onChange={set('service')}
           onFocus={() => setFocused('service')}
           onBlur={() => setFocused(null)}
-          style={{
-            ...field,
-            ...borderFor('service'),
-            appearance: 'none',
-            cursor: 'pointer',
-            backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231a8fff' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")`,
-            backgroundRepeat: 'no-repeat',
-            backgroundPosition: 'right 16px center',
-            paddingRight: '40px',
-          }}
+          style={{ ...field, ...borderFor('service'), ...selectStyle }}
         >
           <option value="" style={{ background: '#0e1216' }}>Select a service...</option>
           {SERVICES.map((s) => (
+            <option key={s} value={s} style={{ background: '#0e1216' }}>{s}</option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label style={label}>How did you hear about us?</label>
+        <select
+          value={form.source}
+          onChange={set('source')}
+          onFocus={() => setFocused('source')}
+          onBlur={() => setFocused(null)}
+          style={{ ...field, ...borderFor('source'), ...selectStyle }}
+        >
+          <option value="" style={{ background: '#0e1216' }}>Select one (optional)...</option>
+          {SOURCES.map((s) => (
             <option key={s} value={s} style={{ background: '#0e1216' }}>{s}</option>
           ))}
         </select>
