@@ -18,6 +18,7 @@ export default function Navbar() {
     { label: 'PPF', href: '/#ppf' },
     { label: 'Paint Correction', href: '/#paint-correction' },
     { label: 'Marine · Aviation · RV', href: '/#specialty' },
+    { label: 'Guides', href: '/guides' },
   ]
 
   return (

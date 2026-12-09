@@ -1,3 +1,4 @@
+import { GUIDES } from '@/lib/guides'
 import Image from 'next/image'
 import Navbar from '@/components/Navbar'
 import ParallaxScroll from '@/components/ParallaxScroll'
@@ -417,6 +418,24 @@ export default function Home() {
                       <strong>{s.title} →</strong>
                       <span>{s.sub}</span>
                     </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+
+
+            {/* 05 — Guides */}
+            <div id="guides" className="zd-svc-card2" data-reveal>
+              <div className="zd-svc-card2__head">
+                <span className="zd-svc-card2__num">05</span>
+                <h3 className="zd-svc-card2__title">Guides</h3>
+                <span className="zd-svc-card2__meta">Straight answers before you book</span>
+              </div>
+              <div className="zd-guide-links">
+                {GUIDES.map((g) => (
+                  <a key={g.slug} href={`/guides/${g.slug}`}>
+                    <strong>{g.title} →</strong>
+                    <span>{g.summary}</span>
                   </a>
                 ))}
               </div>
