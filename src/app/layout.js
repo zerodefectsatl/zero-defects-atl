@@ -105,6 +105,38 @@ const jsonLd = [
               },
               priceSpecification: {
                 '@type': 'PriceSpecification',
+                minPrice: 2500,
+                maxPrice: 3000,
+                priceCurrency: 'USD',
+                description: 'Small cars $2,500 · Medium $2,750 · Large $3,000',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'CCI Revolution Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2000,
+                maxPrice: 2500,
+                priceCurrency: 'USD',
+                description: 'Small cars $2,000 · Medium $2,250 · Large $2,500',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'CCI Advance Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description: 'Best-value ceramic coating — 3–5 years of protection with high gloss and a slick finish.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
                 minPrice: 1500,
                 maxPrice: 2000,
                 priceCurrency: 'USD',
@@ -115,18 +147,15 @@ const jsonLd = [
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'CCI Revolution Ceramic Coating',
+                name: 'CCI Pro Ceramic Coating',
                 url: `${siteUrl}/ceramic-coating`,
-                description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels. Call for pricing.',
+                description: 'Most affordable coating package — wash, clay bar decontamination, one-step polish and CCI Pro ceramic coating with up to 3 years of protection.',
               },
-            },
-            {
-              '@type': 'Offer',
-              itemOffered: {
-                '@type': 'Service',
-                name: 'CCI Advance Ceramic Coating',
-                url: `${siteUrl}/ceramic-coating`,
-                description: 'Best-value ceramic coating — 3–5 years of protection with high gloss and a slick finish. Call for pricing.',
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 1000,
+                priceCurrency: 'USD',
+                description: 'Starting at $1,000',
               },
             },
           ],
@@ -258,7 +287,7 @@ const jsonLd = [
         name: 'How much does ceramic coating cost in Braselton, GA?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Gtechniq Crystal Serum Ultra starts at $1,500 for small cars, $1,750 for medium, and $2,000 for large vehicles, and includes a 9-year warranty. CCI Revolution and Advance pricing is available by quote. Call 404-406-3355 for a custom estimate.',
+          text: 'Zero Defects ATL offers four ceramic coating packages. CCI Pro starts at $1,000 (up to 3 years). CCI Advance is $1,500 small / $1,750 medium / $2,000 large (3–5 years). CCI Revolution is $2,000 small / $2,250 medium / $2,500 large (6+ years). Gtechniq Crystal Serum Ultra is $2,500 small / $2,750 medium / $3,000 large, includes paint correction and a 9-year warranty. Every coating takes a minimum of 2 days in the shop. Call 404-406-3355 for an exact quote.',
         },
       },
       {

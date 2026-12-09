@@ -38,12 +38,14 @@ export default function CeramicCoatingPage() {
         'Gtechniq Crystal Serum Ultra · 9-year warranty',
         'CCI Revolution · 6+ years of protection',
         'CCI Advance · 3–5 years, daily-driver value',
+        'CCI Pro · up to 3 years, our most affordable package',
         'Full multi-stage paint correction on every install',
         'Aftercare guide + maintenance walkthrough',
       ]}
       faq={[
-        { q: 'How long does ceramic coating last?', a: 'Gtechniq Crystal Serum Ultra carries a 9-year warranty, CCI Revolution lasts 6+ years, and CCI Advance lasts 3–5 years. Real-world longevity depends on wash habits and whether the car is garaged.' },
-        { q: 'How much does ceramic coating cost near Braselton?', a: 'Crystal Serum Ultra starts at $1,500 for small cars, $1,750 for medium, and $2,000 for large vehicles, including paint correction. Call 404-406-3355 for a custom quote.' },
+        { q: 'How long does ceramic coating last?', a: 'Gtechniq Crystal Serum Ultra carries a 9-year warranty, CCI Revolution lasts 6+ years, CCI Advance lasts 3–5 years, and CCI Pro lasts up to 3 years. Real-world longevity depends on wash habits and whether the car is garaged.' },
+        { q: 'How much does ceramic coating cost near Braselton?', a: 'CCI Pro starts at $1,000. CCI Advance is $1,500 small / $1,750 medium / $2,000 large. CCI Revolution is $2,000 small / $2,250 medium / $2,500 large. Gtechniq Crystal Serum Ultra is $2,500 small / $2,750 medium / $3,000 large, including paint correction. Every coating takes a minimum of 2 days in our shop. Call 404-406-3355 for an exact quote.' },
+        { q: 'How long does a ceramic coating take?', a: 'Every ceramic coating package takes a minimum of 2 days and is done entirely inside our Braselton shop — never in a driveway.' },
         { q: 'Do you serve Buford, Cumming, and Gainesville?', a: 'Yes — we\'re based in Braselton and regularly coat cars from Buford, Cumming, Gainesville, Flowery Branch, and across metro Atlanta.' },
       ]}
       related={[

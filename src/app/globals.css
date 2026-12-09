@@ -1392,7 +1392,7 @@ body {
 .zd-svc-card2__brand { font-family: var(--font-barlow-cond), sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #1a8fff; margin-bottom: 4px; }
 .zd-svc-card2--row { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
 
-.zd-coat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.zd-coat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .zd-coat-item { display: flex; flex-direction: column; background: rgba(8,10,12,0.5); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 24px; }
 .zd-coat-item__top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
 .zd-coat-item__num { font-family: var(--font-bebas-neue), sans-serif; font-size: 46px; line-height: 1; }

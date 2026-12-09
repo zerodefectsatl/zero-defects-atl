@@ -27,11 +27,11 @@ const sections = [
     items: [
       {
         q: 'Which ceramic coating is right for my car?',
-        a: 'For daily-driven cars in Georgia weather, CCI Advance (3–5 yrs) or CCI Revolution (6+ yrs) hit the sweet spot of cost and durability. For exotics, weekend cars, or anything you want to keep for a long time, Gtechniq Crystal Serum Ultra is the pinnacle — a dual-layer 10H/7H system with a 9-year warranty, rated from −40°C to +250°C. We walk through your goals on the consultation call before recommending.',
+        a: 'For daily-driven cars in Georgia weather, CCI Pro (up to 3 yrs, from $1,000), CCI Advance (3–5 yrs) or CCI Revolution (6+ yrs) hit the sweet spot of cost and durability. For exotics, weekend cars, or anything you want to keep for a long time, Gtechniq Crystal Serum Ultra is the pinnacle — a dual-layer 10H/7H system with a 9-year warranty, rated from −40°C to +250°C. We walk through your goals on the consultation call before recommending.',
       },
       {
         q: 'How long does each ceramic coating last?',
-        a: 'Gtechniq Crystal Serum Ultra: 9-year warranty. CCI Revolution: 6+ years. CCI Advance: 3–5 years. Real-world longevity depends on wash habits, parking environment (garage vs outdoor), and annual maintenance. We provide aftercare instructions with every install.',
+        a: 'Gtechniq Crystal Serum Ultra: 9-year warranty. CCI Revolution: 6+ years. CCI Advance: 3–5 years. CCI Pro: up to 3 years. Real-world longevity depends on wash habits, parking environment (garage vs outdoor), and annual maintenance. We provide aftercare instructions with every install.',
       },
       {
         q: 'Which PPF packages do you install?',
@@ -39,7 +39,7 @@ const sections = [
       },
       {
         q: 'What warranties come with my install?',
-        a: 'Ceramic: warranty depends on the product — 9 years (Crystal Serum Ultra), 6+ years (CCI Revolution), 3–5 years (CCI Advance). PPF: 10-year XPEL manufacturer warranty against yellowing, peeling, cracking, and adhesive failure. We provide all paperwork at delivery and the warranties transfer with the vehicle if you sell it.',
+        a: 'Ceramic: warranty depends on the product — 9 years (Crystal Serum Ultra), 6+ years (CCI Revolution), 3–5 years (CCI Advance), up to 3 years (CCI Pro). PPF: 10-year XPEL manufacturer warranty against yellowing, peeling, cracking, and adhesive failure. We provide all paperwork at delivery and the warranties transfer with the vehicle if you sell it.',
       },
     ],
   },
@@ -48,7 +48,7 @@ const sections = [
     items: [
       {
         q: 'How long does a typical install take?',
-        a: 'Ceramic-only with correction: 2–3 days depending on paint condition. Full-front PPF: 2 days. Full-vehicle PPF: 4–6 days. Combo installs (PPF + ceramic over top) add 1–2 days. We give you a firm timeline at the consultation — we don’t rush.',
+        a: 'Every ceramic coating package takes a minimum of 2 days, done entirely inside our Braselton shop. Full Front End PPF: 1 full day. Full-vehicle PPF: 2+ days. Combo installs (PPF + ceramic over top) add 1–2 days. We give you a firm timeline at the consultation — we don’t rush.',
       },
       {
         q: 'When can I drive my car after a ceramic coating?',

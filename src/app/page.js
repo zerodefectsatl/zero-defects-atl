@@ -38,10 +38,10 @@ const reviews = [
 ]
 
 const stats = [
-  { num: '17+', label: 'Years of Experience' },
+  { num: '18+', label: 'Years of Experience' },
   { num: '500+', label: 'Vehicles Protected' },
   { num: '3', label: 'Premium Certifications' },
-  { num: '5★', label: 'Google Rating' },
+  { num: '4.9★', label: 'Google Rating' },
 ]
 
 const coatingServices = [
@@ -58,9 +58,9 @@ const coatingServices = [
       'Accredited installer — only shop in the area',
     ],
     pricing: [
-      { label: 'Small Cars', price: '$1,500' },
-      { label: 'Medium Cars', price: '$1,750' },
-      { label: 'Large Cars', price: '$2,000' },
+      { label: 'Small Cars', price: '$2,500' },
+      { label: 'Medium Cars', price: '$2,750' },
+      { label: 'Large Cars', price: '$3,000' },
     ],
     warranty: '9-Year Warranty',
   },
@@ -76,7 +76,11 @@ const coatingServices = [
       'Single coat covers paint, trim, plastics & wheels',
       'Unmatched hydrophobic performance',
     ],
-    pricing: [{ label: 'Flagship', price: 'Call for Pricing' }],
+    pricing: [
+      { label: 'Small Cars', price: '$2,000' },
+      { label: 'Medium Cars', price: '$2,250' },
+      { label: 'Large Cars', price: '$2,500' },
+    ],
     warranty: '6+ Year Protection',
   },
   {
@@ -91,8 +95,27 @@ const coatingServices = [
       'Ultra-high gloss · super slick surface',
       'Paint, trim, plastics & wheels — one product',
     ],
-    pricing: [{ label: 'Best Value', price: 'Call for Pricing' }],
+    pricing: [
+      { label: 'Small Cars', price: '$1,500' },
+      { label: 'Medium Cars', price: '$1,750' },
+      { label: 'Large Cars', price: '$2,000' },
+    ],
     warranty: '3–5 Year Protection',
+  },
+  {
+    num: '04',
+    brand: 'CCI',
+    name: 'Pro',
+    tag: 'Most Affordable',
+    desc: 'Our entry-level coating package — real ceramic protection, professionally installed, at the most approachable price.',
+    features: [
+      'Up to 3 years of protection',
+      'Full wash & clay bar decontamination',
+      'One-step machine polish',
+      'Professionally installed in our Braselton shop',
+    ],
+    pricing: [{ label: 'Starting At', price: '$1,000' }],
+    warranty: 'Up to 3-Year Protection',
   },
 ]
 
@@ -555,7 +578,7 @@ export default function Home() {
           <div className="zd-about-grid">
             <div className="zd-about-body" data-reveal>
               <p>Some standards don&rsquo;t have a middle ground. You either meet them or you don&rsquo;t. That&rsquo;s the philosophy Chris Kessler built a career on.</p>
-              <p>CK has spent more than 17 years in this industry — nearly his entire professional life. He didn&rsquo;t come up in a dealership detail bay. His experience runs deeper: hands-on work with professional race teams, where the relationship between surface preparation and performance is literal, not theoretical. Motorsport sharpens your eye. When you&rsquo;ve worked on cars that run at Road Atlanta, you stop tolerating imperfection — you develop a standard, and you hold to it.</p>
+              <p>CK has been in this industry professionally since 2008 — nearly his entire professional life. He didn&rsquo;t come up in a dealership detail bay. His experience runs deeper: hands-on work with professional race teams, where the relationship between surface preparation and performance is literal, not theoretical. Motorsport sharpens your eye. When you&rsquo;ve worked on cars that run at Road Atlanta, you stop tolerating imperfection — you develop a standard, and you hold to it.</p>
               <p>Zero Defects ATL is based in Braselton, Georgia — minutes from Road Atlanta, one of the most respected road courses in North America. This is Northeast Georgia: a region where exotic, luxury, and performance vehicles are part of everyday life, and where the people who own them expect more than an average shop can deliver.</p>
               <p>CK holds three of the most respected credentials in the protective coatings industry — a <strong>CCI Certified Pro Installer</strong>, an <strong>XPEL Authorized Installer</strong> for paint protection film, and a <strong>Gtechniq Crystal Serum Ultra Accredited Installer</strong>. These require factory training, documented application standards, and ongoing accountability to the manufacturer. When CK puts his name on a job, those credentials are on the line with it.</p>
               <p>The vehicles that come through reflect that standard: Ferraris, Porsches, Lamborghinis, McLarens, Aston Martins — owners who understand exactly what their car is worth, and what it takes to protect it properly.</p>
@@ -567,7 +590,7 @@ export default function Home() {
                 <div className="zd-about-cred"><span className="zd-about-cred__k">CCI</span><span className="zd-about-cred__v">Certified Pro Installer</span></div>
                 <div className="zd-about-cred"><span className="zd-about-cred__k">XPEL</span><span className="zd-about-cred__v">Authorized Installer</span></div>
                 <div className="zd-about-cred"><span className="zd-about-cred__k">Gtechniq</span><span className="zd-about-cred__v">Crystal Serum Ultra Accredited</span></div>
-                <div className="zd-about-cred"><span className="zd-about-cred__k">17+ Years</span><span className="zd-about-cred__v">Motorsport-honed experience</span></div>
+                <div className="zd-about-cred"><span className="zd-about-cred__k">Since 2008</span><span className="zd-about-cred__v">Motorsport-honed experience</span></div>
               </div>
               <div style={{ marginTop: '28px', display: 'flex', justifyContent: 'center' }}>
                 <a href="https://certifiedprofessionaldetailers.com" target="_blank" rel="noopener noreferrer" title="CCI Certified Pro Installer — Verified">

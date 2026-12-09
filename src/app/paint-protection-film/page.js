@@ -43,6 +43,7 @@ export default function PaintProtectionFilmPage() {
       ]}
       faq={[
         { q: 'How much does PPF cost near Braselton?', a: 'XPEL PPF starts at $2,000 for a Full Front End, $2,750 for the Track Pack, and $6,500 for a full vehicle in gloss ($7,000 in XPEL Stealth satin). Final price depends on the vehicle. Call or text 404-406-3355 for an exact quote.' },
+        { q: 'How long does PPF installation take?', a: 'A Full Front End takes 1 full day. A full-vehicle wrap takes 2 or more days. All work is done inside our Braselton shop.' },
         { q: 'What does PPF protect against?', a: 'Rock chips, road debris, bug etching, light scratches, and abrasion. It\'s physical armor — pair it with ceramic coating for gloss and chemical protection too.' },
         { q: 'Where do you install PPF?', a: 'We\'re based in Braselton and are a popular XPEL installer for Gainesville, Buford, Cumming, Flowery Branch, and the wider metro Atlanta area.' },
         { q: 'How long does PPF last?', a: 'XPEL Ultimate Plus carries a 10-year warranty and stays clear and self-healing throughout, with proper care.' },
