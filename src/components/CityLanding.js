@@ -6,9 +6,9 @@ const LIME = '#f5ff36'
 const BLUE = '#1a8fff'
 const DISPLAY = 'var(--font-bebas-neue), Manrope, sans-serif'
 
-const SERVICES = [
-  { href: '/ceramic-coating', name: 'Ceramic Coating', blurb: 'CCI Pro, Advance and Revolution ceramic coatings from $1,000 — gloss, water beading and UV protection for up to 6+ years.' },
-  { href: '/paint-protection-film', name: 'Paint Protection Film', blurb: 'XPEL self-healing film against rock chips and road debris. Computer-cut, 10-year warranty.' },
+const SERVICES = (slug) => [
+  { href: `/ceramic-coating/${slug}`, name: 'Ceramic Coating', blurb: 'CCI Pro, Advance and Revolution ceramic coatings from $1,000 — gloss, water beading and UV protection for up to 6+ years.' },
+  { href: `/paint-protection-film/${slug}`, name: 'Paint Protection Film', blurb: 'XPEL self-healing film against rock chips and road debris. Computer-cut, 10-year warranty.' },
   { href: '/paint-correction', name: 'Paint Correction', blurb: 'Multi-stage machine polishing that removes swirls and oxidation — the foundation of every install.' },
 ]
 
@@ -43,7 +43,7 @@ export default function CityLanding({ city }) {
         <div style={{ borderTop: '1px solid #262626', marginTop: 34, paddingTop: 28 }}>
           <p className="tile-eyebrow" style={{ color: BLUE }}>What we do in {city.name}</p>
           <div style={{ display: 'grid', gap: 6, gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))' }}>
-            {SERVICES.map((s) => (
+            {SERVICES(city.slug).map((s) => (
               <a key={s.href} href={s.href} style={{ background: '#171717', border: '1px solid #262626', borderRadius: 8, padding: '18px 20px', textDecoration: 'none', color: '#fff' }}>
                 <h2 style={{ fontSize: 17, fontWeight: 800, margin: '0 0 8px' }}>{s.name} →</h2>
                 <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 14, lineHeight: 1.55, margin: 0 }}>{s.blurb}</p>
@@ -51,6 +51,14 @@ export default function CityLanding({ city }) {
             ))}
           </div>
         </div>
+
+        {/* Specialty */}
+        <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: 14, lineHeight: 1.6, margin: '14px 0 0' }}>
+          Also serving {city.name}:{' '}
+          <a href="/marine" style={{ color: BLUE, textDecoration: 'none', fontWeight: 600 }}>boat coating</a>,{' '}
+          <a href="/aviation" style={{ color: BLUE, textDecoration: 'none', fontWeight: 600 }}>aircraft coating</a> and{' '}
+          <a href="/rv" style={{ color: BLUE, textDecoration: 'none', fontWeight: 600 }}>RV coating</a>.
+        </p>
 
         {/* Local context */}
         <div style={{ borderTop: '1px solid #262626', marginTop: 34, paddingTop: 28 }}>

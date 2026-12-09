@@ -131,8 +131,11 @@ export function cityJsonLd({ slug, cityName }) {
  * JSON-LD for an individual service landing page: a Service node plus a
  * BreadcrumbList. Returns an array ready to JSON.stringify into a script tag.
  */
-export function serviceJsonLd({ path, name, serviceType, description }) {
+export function serviceJsonLd({ path, name, serviceType, description, areas = SERVICE_AREAS, parent }) {
   const url = `${SITE_URL}${path}`
+  const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL }]
+  if (parent) crumbs.push({ '@type': 'ListItem', position: 2, name: parent.name, item: `${SITE_URL}${parent.path}` })
+  crumbs.push({ '@type': 'ListItem', position: crumbs.length + 1, name, item: url })
   return [
     {
       '@context': 'https://schema.org',
@@ -142,7 +145,7 @@ export function serviceJsonLd({ path, name, serviceType, description }) {
       description,
       url,
       provider: localBusinessNode(),
-      areaServed: SERVICE_AREAS.map((city) => ({
+      areaServed: areas.map((city) => ({
         '@type': 'City',
         name: `${city}, GA`,
       })),
@@ -150,10 +153,7 @@ export function serviceJsonLd({ path, name, serviceType, description }) {
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name, item: url },
-      ],
+      itemListElement: crumbs,
     },
   ]
 }

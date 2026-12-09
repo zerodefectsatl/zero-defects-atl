@@ -26,8 +26,24 @@ export default function ServiceLanding({
   included = [],
   faq = [],
   related = [],
+  gallery = [],
+  areaHeading,
+  areaText,
+  backHref = '/',
+  backLabel = 'Back to home',
+  heroAlt,
+  schemaName,
+  schemaAreas,
+  schemaParent,
 }) {
-  const jsonLd = serviceJsonLd({ path, name: serviceType, serviceType, description: schemaDescription })
+  const jsonLd = serviceJsonLd({
+    path,
+    name: schemaName || serviceType,
+    serviceType,
+    description: schemaDescription,
+    ...(schemaAreas ? { areas: schemaAreas } : {}),
+    parent: schemaParent,
+  })
   const areasLine = SERVICE_AREAS.join(', ')
 
   return (
@@ -43,7 +59,7 @@ export default function ServiceLanding({
             <div className="parallax-bg">
               <Image
                 src={heroImage}
-                alt={`${serviceType} at Zero Defects ATL in Braselton, GA`}
+                alt={heroAlt || `${serviceType} at Zero Defects ATL in Braselton, GA`}
                 fill
                 priority
                 sizes="100vw"
@@ -52,8 +68,8 @@ export default function ServiceLanding({
               <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(90deg, rgba(16,16,16,0.94) 0%, rgba(16,16,16,0.72) 38%, rgba(16,16,16,0.25) 68%, rgba(16,16,16,0) 100%)' }} />
             </div>
             <div className="parallax-fg" style={{ padding: '80px 38px 44px', maxWidth: 600 }}>
-              <a href="/" style={{ display: 'inline-block', marginBottom: 22, fontSize: 11, letterSpacing: 3, textTransform: 'uppercase', color: LIME, textDecoration: 'none', fontWeight: 700 }}>
-                ← Back to home
+              <a href={backHref} style={{ display: 'inline-block', marginBottom: 22, fontSize: 11, letterSpacing: 3, textTransform: 'uppercase', color: LIME, textDecoration: 'none', fontWeight: 700 }}>
+                ← {backLabel}
               </a>
               <p className="tile-eyebrow">{eyebrow}</p>
               <h1 style={{ fontFamily: DISPLAY, fontWeight: 800, fontSize: 'clamp(40px, 6vw, 76px)', lineHeight: 0.98, letterSpacing: 0.5, margin: '0 0 20px' }}>
@@ -100,12 +116,30 @@ export default function ServiceLanding({
               </div>
             )}
 
+            {/* Photo gallery (optional) */}
+            {gallery.length > 0 && (
+              <div style={{ borderTop: '1px solid #262626', paddingTop: 28, marginBottom: 36 }}>
+                <p className="tile-eyebrow">Recent work</p>
+                <div style={{ display: 'grid', gap: 6, gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))' }}>
+                  {gallery.map((g, i) => (
+                    <figure key={i} style={{ position: 'relative', aspectRatio: '4 / 3', margin: 0, borderRadius: 8, overflow: 'hidden', background: '#171717' }}>
+                      <Image src={g.src} alt={g.alt} fill sizes="(max-width: 700px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Service area */}
             <div style={{ borderTop: '1px solid #262626', paddingTop: 28, marginBottom: 36 }}>
-              <h2 style={{ fontSize: 18, fontWeight: 800, margin: '0 0 8px' }}>{serviceType} near you in North Georgia</h2>
+              <h2 style={{ fontSize: 18, fontWeight: 800, margin: '0 0 8px' }}>{areaHeading || `${serviceType} near you in North Georgia`}</h2>
               <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: 15, lineHeight: 1.7, margin: 0 }}>
-                Based in Braselton, we serve {areasLine} and the surrounding metro Atlanta area.
-                Searching for {serviceType.toLowerCase()} near {SERVICE_AREAS.slice(0, 4).join(', ')}? You&apos;re in the right place.
+                {areaText || (
+                  <>
+                    Based in Braselton, we serve {areasLine} and the surrounding metro Atlanta area.
+                    Searching for {serviceType.toLowerCase()} near {SERVICE_AREAS.slice(0, 4).join(', ')}? You&apos;re in the right place.
+                  </>
+                )}
               </p>
             </div>
 
