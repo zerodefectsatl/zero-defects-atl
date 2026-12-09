@@ -30,7 +30,7 @@ const services = [
     name: 'Ceramic Coating',
     subtitle: 'Gtechniq Crystal Serum Ultra · Accredited Installer',
     desc: 'The absolute pinnacle of ceramic protection. Our dual-layer 10H/7H system is the only ceramic coating rated from −40°C to +250°C — and we\'re the only shop in the area with Gtechniq CSU accreditation. Every coating includes full paint correction.',
-    features: ['Crystal Serum Ultra · 9-year warranty', 'CCI Revolution · 6+ years', 'CCI Advance · 3–5 years', 'Paint correction included on every install'],
+    features: ['Crystal Serum Ultra · 9-year warranty', 'CCI Revolution · 6+ years', 'CCI Advance · 3–5 years', 'CCI Pro · up to 3 years', 'Paint correction included on every install'],
     img: '/images/gallery/g-techniq-ultra-serum.jpg',
     cta: 'Get a Ceramic Quote',
     slug: '/ceramic-coating',
@@ -102,7 +102,7 @@ export default function ServicesPage() {
                 Every service we offer starts with the same standard: paint correction first, protection second. Whether it&apos;s Gtechniq Crystal Serum Ultra, XPEL PPF, or a multi-stage polish — we never apply protection over compromised paint. That&apos;s the Zero Defects difference.
               </p>
               <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 13, marginTop: 20 }}>
-                Gtechniq CSU Accredited &middot; XPEL Authorized &middot; CCI Certified &middot; 17+ Years
+                Gtechniq CSU Accredited &middot; XPEL Authorized &middot; CCI Certified &middot; Since 2008
               </p>
             </div>
           </div>

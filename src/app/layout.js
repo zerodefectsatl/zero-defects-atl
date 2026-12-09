@@ -98,10 +98,25 @@ const jsonLd = [
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Gtechniq Crystal Serum Ultra Ceramic Coating',
+                name: 'CCI Revolution Ceramic Coating',
                 url: `${siteUrl}/ceramic-coating`,
-                description:
-                  'Dual-layer 10H/7H ceramic coating for paint, glass, wheels, calipers and trim. Includes wash, decontamination, clay bar and paint correction. 9-year warranty.',
+                description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2000,
+                maxPrice: 2500,
+                priceCurrency: 'USD',
+                description: 'Small cars $2,000 · Medium $2,250 · Large $2,500',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'CCI Advance Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description: 'Best-value ceramic coating — 3–5 years of protection with high gloss and a slick finish.',
               },
               priceSpecification: {
                 '@type': 'PriceSpecification',
@@ -115,18 +130,32 @@ const jsonLd = [
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'CCI Revolution Ceramic Coating',
+                name: 'CCI Pro Ceramic Coating',
                 url: `${siteUrl}/ceramic-coating`,
-                description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels. Call for pricing.',
+                description: 'Most affordable coating package — wash, clay bar decontamination, one-step polish and CCI Pro ceramic coating with up to 3 years of protection.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 1000,
+                priceCurrency: 'USD',
+                description: 'Starting at $1,000',
               },
             },
             {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'CCI Advance Ceramic Coating',
+                name: 'Gtechniq Crystal Serum Ultra Ceramic Coating',
                 url: `${siteUrl}/ceramic-coating`,
-                description: 'Best-value ceramic coating — 3–5 years of protection with high gloss and a slick finish. Call for pricing.',
+                description:
+                  'Dual-layer 10H/7H ceramic coating for paint, glass, wheels, calipers and trim. Includes wash, decontamination, clay bar and paint correction. 9-year warranty.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2500,
+                maxPrice: 3000,
+                priceCurrency: 'USD',
+                description: 'Small cars $2,500 · Medium $2,750 · Large $3,000',
               },
             },
           ],
@@ -142,7 +171,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Full Front End',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Full hood, front fenders, bumper, mirrors, headlights. Our most popular package — shields all major impact areas from rock chips and road rash. XPEL Ultimate Plus or Stealth, 10-year warranty. Call for pricing.',
+                  'Full hood, front fenders, bumper, mirrors, headlights. Our most popular package — shields all major impact areas from rock chips and road rash. XPEL Ultimate Plus or Stealth, 10-year warranty. Starting at $2,000.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2000,
+                priceCurrency: 'USD',
+                description: 'Starting at $2,000; final price depends on the vehicle',
               },
             },
             {
@@ -152,7 +187,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Track Pack',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Full hood, front fenders, bumper, mirrors, headlights, A-pillars & 1/4 roof, rocker panels. Track-focused protection for the most capable vehicles. 10-year warranty. Call for pricing.',
+                  'Full hood, front fenders, bumper, mirrors, headlights, A-pillars & 1/4 roof, rocker panels. Track-focused protection for the most capable vehicles. 10-year warranty. Starting at $2,750.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2750,
+                priceCurrency: 'USD',
+                description: 'Starting at $2,750; final price depends on the vehicle',
               },
             },
             {
@@ -162,7 +203,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Full Vehicle',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Every painted panel covered in XPEL Ultimate Plus (gloss) or Stealth (matte) self-healing film. 10-year warranty. Call for pricing.',
+                  'Every painted panel covered in XPEL Ultimate Plus (gloss) or Stealth (matte) self-healing film. 10-year warranty. Starting at $6,500 in gloss or $7,000 in Stealth.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 6500,
+                priceCurrency: 'USD',
+                description: 'Gloss from $6,500 · Stealth from $7,000; final price depends on the vehicle',
               },
             },
           ],
@@ -240,7 +287,15 @@ const jsonLd = [
         name: 'How much does ceramic coating cost in Braselton, GA?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Gtechniq Crystal Serum Ultra starts at $1,500 for small cars, $1,750 for medium, and $2,000 for large vehicles, and includes a 9-year warranty. CCI Revolution and Advance pricing is available by quote. Call 404-406-3355 for a custom estimate.',
+          text: 'Zero Defects ATL offers four ceramic coating packages. CCI Pro starts at $1,000 (up to 3 years). CCI Advance is $1,500 small / $1,750 medium / $2,000 large (3–5 years). CCI Revolution is $2,000 small / $2,250 medium / $2,500 large (6+ years). Gtechniq Crystal Serum Ultra is $2,500 small / $2,750 medium / $3,000 large, includes paint correction and a 9-year warranty. Every coating takes a minimum of 2 days in the shop. Call 404-406-3355 for an exact quote.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How much does paint protection film (PPF) cost in Braselton, GA?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'XPEL PPF at Zero Defects ATL starts at $2,000 for a Full Front End, $2,750 for the Track Pack, and $6,500 for a full vehicle in gloss ($7,000 in XPEL Stealth satin). Final price depends on the vehicle. Call or text 404-406-3355 for an exact quote.',
         },
       },
       {

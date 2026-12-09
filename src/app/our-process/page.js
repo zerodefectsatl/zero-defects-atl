@@ -48,9 +48,9 @@ const steps = [
 ]
 
 const timing = [
-  { label: 'Ceramic-only with correction', value: '2–3 days' },
-  { label: 'Full-front PPF', value: '2 days' },
-  { label: 'Full-vehicle PPF', value: '4–6 days' },
+  { label: 'Ceramic coating (any package)', value: '2 days minimum' },
+  { label: 'Full Front End PPF', value: '1 full day' },
+  { label: 'Full-vehicle PPF', value: '2+ days' },
   { label: 'PPF + ceramic combo', value: '+1–2 days' },
 ]
 

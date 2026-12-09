@@ -104,7 +104,7 @@ export default function ZdMentalityPage() {
             That&rsquo;s the philosophy CK built a career on.
           </p>
           <p style={lead}>
-            CK has spent more than 17 years in this industry &mdash; nearly his entire professional
+            CK has been in this industry professionally since 2008 &mdash; nearly his entire professional
             life. He didn&rsquo;t come up in a dealership detail bay. His experience runs deeper:
             hands-on work with professional race teams, where the relationship between surface
             preparation and performance is literal, not theoretical. Motorsport has a way of sharpening
