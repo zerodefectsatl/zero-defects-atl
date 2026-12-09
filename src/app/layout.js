@@ -44,12 +44,12 @@ const jsonLd = [
       latitude: 34.1018,
       longitude: -83.796,
     },
-    openingHours: 'Mo-Fr 08:00-18:00',
+    openingHours: ['Mo-Fr 09:00-18:00', 'Sa 10:00-16:00'],
     aggregateRating: {
       '@type': 'AggregateRating',
-      ratingValue: '5',
+      ratingValue: '4.9',
       bestRating: '5',
-      ratingCount: '40',
+      ratingCount: '45',
     },
     review: [
       {

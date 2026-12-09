@@ -73,7 +73,7 @@ export default function Footer() {
             </a>
           </address>
           <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 13, marginTop: 12 }}>
-            Mon–Fri 8am–6pm · By appointment
+            Mon–Fri 9am–6pm · Sat 10am–4pm
           </p>
         </div>
 
