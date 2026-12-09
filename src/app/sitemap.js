@@ -1,4 +1,5 @@
 import { CITIES } from '@/lib/cities'
+import { GUIDES } from '@/lib/guides'
 
 const siteUrl = 'https://www.zerodefectsatl.com'
 
@@ -15,6 +16,8 @@ const routes = [
   { path: '/rv', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/service-areas', priority: 0.8, changeFrequency: 'monthly' },
   ...CITIES.map((c) => ({ path: `/service-areas/${c.slug}`, priority: 0.8, changeFrequency: 'monthly' })),
+  { path: '/guides', priority: 0.7, changeFrequency: 'monthly' },
+  ...GUIDES.map((g) => ({ path: `/guides/${g.slug}`, priority: 0.7, changeFrequency: 'monthly' })),
   { path: '/gallery', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/reviews', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/faq', priority: 0.7, changeFrequency: 'monthly' },

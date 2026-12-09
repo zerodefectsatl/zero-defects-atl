@@ -13,6 +13,7 @@ const QUICK_LINKS = [
   { label: 'Gallery', href: '/gallery' },
   { label: 'Reviews', href: '/reviews' },
   { label: 'FAQ', href: '/faq' },
+  { label: 'Guides', href: '/guides' },
 ]
 
 const labelStyle = {
