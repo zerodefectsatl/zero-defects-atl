@@ -223,6 +223,33 @@ const jsonLd = [
             description: 'Multi-stage machine polishing that removes swirls, scratches, water spots and oxidation. Included with every Crystal Serum Ultra coating.',
           },
         },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Boat Ceramic Coating & PPF',
+            url: `${siteUrl}/marine`,
+            description: 'Ceramic coating, gelcoat correction and clear PPF for wake boats and trailerable boats from Lake Lanier. Done inside the Braselton shop. Quoted per boat.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Aircraft Ceramic Coating',
+            url: `${siteUrl}/aviation`,
+            description: 'Mobile aircraft paint correction and ceramic coating performed in the owner\'s hangar at North Georgia airports within driving distance of Braselton. Quoted per aircraft.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'RV Ceramic Coating',
+            url: `${siteUrl}/rv`,
+            description: 'Ceramic coating, fiberglass oxidation correction and front-cap PPF for motorhomes, travel trailers, fifth wheels and camper vans. Quoted by length and condition.',
+          },
+        },
       ],
     },
     hasCredential: [
@@ -238,6 +265,9 @@ const jsonLd = [
       'CCI ceramic coatings',
       'Gtechniq Crystal Serum Ultra',
       'Paint correction',
+      'Boat ceramic coating',
+      'Aircraft ceramic coating',
+      'RV ceramic coating',
       'Exotic and performance car paint care',
     ],
     email: 'zerodefectsatl@gmail.com',
