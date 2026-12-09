@@ -35,10 +35,10 @@ export default function CeramicCoatingPage() {
         { title: 'Built for Georgia', body: 'Hydrophobic, UV-stable protection that handles GA heat, pollen, and summer storms.' },
       ]}
       included={[
-        'Gtechniq Crystal Serum Ultra · 9-year warranty',
         'CCI Revolution · 6+ years of protection',
         'CCI Advance · 3–5 years, daily-driver value',
         'CCI Pro · up to 3 years, our most affordable package',
+        'Gtechniq Crystal Serum Ultra · 9-year warranty',
         'Full multi-stage paint correction on every install',
         'Aftercare guide + maintenance walkthrough',
       ]}

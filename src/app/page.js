@@ -47,25 +47,6 @@ const stats = [
 const coatingServices = [
   {
     num: '01',
-    brand: 'Gtechniq',
-    name: 'Crystal Serum Ultra',
-    tag: 'Accredited Installer · Only Shop in the Area',
-    desc: 'The absolute best in ceramic protection. Dual-layer 10H/7H system delivers swirl resistance no 9H coating can match — rated from −40°C to +250°C.',
-    features: [
-      'Paint · Windows · Wheels · Calipers · Trim',
-      'Full wash, decontamination & clay bar included',
-      'Paint correction included',
-      'Accredited installer — only shop in the area',
-    ],
-    pricing: [
-      { label: 'Small Cars', price: '$2,500' },
-      { label: 'Medium Cars', price: '$2,750' },
-      { label: 'Large Cars', price: '$3,000' },
-    ],
-    warranty: '9-Year Warranty',
-  },
-  {
-    num: '02',
     brand: 'CCI',
     name: 'Revolution',
     tag: 'Micro Sediment Suspension Technology',
@@ -84,7 +65,7 @@ const coatingServices = [
     warranty: '6+ Year Protection',
   },
   {
-    num: '03',
+    num: '02',
     brand: 'CCI',
     name: 'Advance',
     tag: 'Best Value',
@@ -103,7 +84,7 @@ const coatingServices = [
     warranty: '3–5 Year Protection',
   },
   {
-    num: '04',
+    num: '03',
     brand: 'CCI',
     name: 'Pro',
     tag: 'Most Affordable',
@@ -116,6 +97,25 @@ const coatingServices = [
     ],
     pricing: [{ label: 'Starting At', price: '$1,000' }],
     warranty: 'Up to 3-Year Protection',
+  },
+  {
+    num: '04',
+    brand: 'Gtechniq',
+    name: 'Crystal Serum Ultra',
+    tag: 'Accredited Installer · Only Shop in the Area',
+    desc: 'The absolute best in ceramic protection. Dual-layer 10H/7H system delivers swirl resistance no 9H coating can match — rated from −40°C to +250°C.',
+    features: [
+      'Paint · Windows · Wheels · Calipers · Trim',
+      'Full wash, decontamination & clay bar included',
+      'Paint correction included',
+      'Accredited installer — only shop in the area',
+    ],
+    pricing: [
+      { label: 'Small Cars', price: '$2,500' },
+      { label: 'Medium Cars', price: '$2,750' },
+      { label: 'Large Cars', price: '$3,000' },
+    ],
+    warranty: '9-Year Warranty',
   },
 ]
 

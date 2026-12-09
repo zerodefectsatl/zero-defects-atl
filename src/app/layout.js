@@ -98,23 +98,6 @@ const jsonLd = [
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Gtechniq Crystal Serum Ultra Ceramic Coating',
-                url: `${siteUrl}/ceramic-coating`,
-                description:
-                  'Dual-layer 10H/7H ceramic coating for paint, glass, wheels, calipers and trim. Includes wash, decontamination, clay bar and paint correction. 9-year warranty.',
-              },
-              priceSpecification: {
-                '@type': 'PriceSpecification',
-                minPrice: 2500,
-                maxPrice: 3000,
-                priceCurrency: 'USD',
-                description: 'Small cars $2,500 · Medium $2,750 · Large $3,000',
-              },
-            },
-            {
-              '@type': 'Offer',
-              itemOffered: {
-                '@type': 'Service',
                 name: 'CCI Revolution Ceramic Coating',
                 url: `${siteUrl}/ceramic-coating`,
                 description: 'Micro Sediment Suspension ceramic coating — 6+ years of protection for paint, trim, plastics and wheels.',
@@ -156,6 +139,23 @@ const jsonLd = [
                 minPrice: 1000,
                 priceCurrency: 'USD',
                 description: 'Starting at $1,000',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Gtechniq Crystal Serum Ultra Ceramic Coating',
+                url: `${siteUrl}/ceramic-coating`,
+                description:
+                  'Dual-layer 10H/7H ceramic coating for paint, glass, wheels, calipers and trim. Includes wash, decontamination, clay bar and paint correction. 9-year warranty.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2500,
+                maxPrice: 3000,
+                priceCurrency: 'USD',
+                description: 'Small cars $2,500 · Medium $2,750 · Large $3,000',
               },
             },
           ],
