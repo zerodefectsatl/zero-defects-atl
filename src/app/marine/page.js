@@ -68,7 +68,7 @@ export default function MarinePage() {
       related={[
         { href: '/aviation', eyebrow: 'Specialty', label: 'Aircraft Coating' },
         { href: '/rv', eyebrow: 'Specialty', label: 'RV Coating' },
-        { href: '/ceramic-coating', eyebrow: 'Automotive', label: 'Ceramic Coating' },
+        { href: '/guides/boat-ceramic-coating-lake-lanier', eyebrow: 'Guide', label: 'Boat Coating for Lake Lanier' },
       ]}
     />
   )

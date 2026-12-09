@@ -53,7 +53,7 @@ export default function CeramicCoatingPage() {
       related={[
         { href: '/paint-protection-film', eyebrow: 'Add Protection', label: 'Paint Protection Film' },
         { href: '/paint-correction', eyebrow: 'The First Step', label: 'Paint Correction' },
-        { href: '/gallery', eyebrow: 'Our Work', label: 'Gallery' },
+        { href: '/guides/ceramic-coating-cost-north-georgia', eyebrow: 'Guide', label: 'Ceramic Coating Cost (2026)' },
       ]}
     />
   )

@@ -51,7 +51,7 @@ export default function PaintProtectionFilmPage() {
       related={[
         { href: '/ppf-layers', eyebrow: 'Interactive 3D', label: 'Explore PPF Layers' },
         { href: '/ceramic-coating', eyebrow: 'Add Gloss', label: 'Ceramic Coating' },
-        { href: '/paint-correction', eyebrow: 'Prep First', label: 'Paint Correction' },
+        { href: '/guides/ppf-vs-ceramic-coating', eyebrow: 'Guide', label: 'PPF vs Ceramic Coating' },
       ]}
     />
   )
