@@ -8,13 +8,14 @@ export const metadata = pageMetadata({
   path: '/services',
   title: 'Ceramic Coating & PPF Services in Atlanta, GA | Zero Defects',
   description:
-    'Gtechniq-accredited ceramic coating, XPEL PPF & paint correction for metro Atlanta, GA. Factory-trained installer in Braselton. Get a free quote today.',
+    'CCI ceramic coatings from $1,000, XPEL PPF & paint correction for metro Atlanta, GA. CCI Certified Pro and XPEL Authorized installer in Braselton. Get a free quote today.',
   ogTitle: 'Ceramic Coating, PPF & Paint Correction in Atlanta, GA | Zero Defects ATL',
   keywords: [
     'ceramic coating Braselton GA',
     'PPF Braselton',
     'paint protection film Atlanta',
     'paint correction Atlanta',
+    'CCI ceramic coating installer Georgia',
     'Gtechniq installer Georgia',
     'XPEL installer Braselton',
     'ceramic coating near Buford',
@@ -28,9 +29,9 @@ const services = [
   {
     rank: '01',
     name: 'Ceramic Coating',
-    subtitle: 'Gtechniq Crystal Serum Ultra · Accredited Installer',
-    desc: 'The absolute pinnacle of ceramic protection. Our dual-layer 10H/7H system is the only ceramic coating rated from −40°C to +250°C — and we\'re the only shop in the area with Gtechniq CSU accreditation. Every coating includes full paint correction.',
-    features: ['Crystal Serum Ultra · 9-year warranty', 'CCI Revolution · 6+ years', 'CCI Advance · 3–5 years', 'CCI Pro · up to 3 years', 'Paint correction included on every install'],
+    subtitle: 'CCI Certified Pro Installer · From $1,000',
+    desc: 'Professional CCI ceramic coatings installed by a CCI Certified Pro Installer — CCI Pro, Advance and Revolution, with up to 6+ years of protection. Every coating is prepped and installed inside our Braselton shop.',
+    features: ['CCI Revolution · 6+ years', 'CCI Advance · 3–5 years', 'CCI Pro · up to 3 years', 'Gtechniq Crystal Serum Ultra · 9-year warranty', 'Paint prepped before every install'],
     img: '/images/gallery/g-techniq-ultra-serum.jpg',
     cta: 'Get a Ceramic Quote',
     slug: '/ceramic-coating',
@@ -99,10 +100,10 @@ export default function ServicesPage() {
             </div>
             <div>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: 16, lineHeight: 1.75, margin: 0 }}>
-                Every service we offer starts with the same standard: paint correction first, protection second. Whether it&apos;s Gtechniq Crystal Serum Ultra, XPEL PPF, or a multi-stage polish — we never apply protection over compromised paint. That&apos;s the Zero Defects difference.
+                Every service we offer starts with the same standard: paint correction first, protection second. Whether it&apos;s a CCI ceramic coating, XPEL PPF, or a multi-stage polish — we never apply protection over compromised paint. That&apos;s the Zero Defects difference.
               </p>
               <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 13, marginTop: 20 }}>
-                Gtechniq CSU Accredited &middot; XPEL Authorized &middot; CCI Certified &middot; Since 2008
+                CCI Certified Pro &middot; XPEL Authorized &middot; Gtechniq Accredited &middot; Since 2008
               </p>
             </div>
           </div>

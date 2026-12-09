@@ -31,7 +31,7 @@ export default function ServiceAreasPage() {
           Where we work
         </h1>
         <p style={{ color: 'rgba(255,255,255,0.78)', fontSize: 18, lineHeight: 1.7, margin: '0 0 32px', maxWidth: 640 }}>
-          Based in Braselton, we bring Gtechniq-accredited ceramic coating, XPEL paint protection film, and paint correction to drivers across North Georgia and metro Atlanta.
+          Based in Braselton, we bring CCI-certified ceramic coating, XPEL paint protection film, and paint correction to drivers across North Georgia and metro Atlanta.
         </p>
 
         <div style={{ display: 'grid', gap: 6, gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))' }}>

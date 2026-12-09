@@ -44,7 +44,7 @@ export const CITIES = [
     name: 'Hoschton',
     drive: 'just minutes from our Braselton studio',
     lead:
-      'Ceramic coating, paint protection film, and paint correction for Hoschton, GA — practically next door to our Braselton shop. Local drivers get the same Gtechniq-accredited coatings and XPEL-authorized PPF, with the easiest drop-off in the area.',
+      'Ceramic coating, paint protection film, and paint correction for Hoschton, GA — practically next door to our Braselton shop. Local drivers get the same CCI-certified coatings and XPEL-authorized PPF, with the easiest drop-off in the area.',
     local:
       'Hoschton and Braselton share a backyard, so Hoschton clients get the quickest turnaround and the easiest consultations — bring the car by or send photos for a written quote.',
   },

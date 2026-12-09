@@ -7,7 +7,7 @@ const BLUE = '#1a8fff'
 const DISPLAY = 'var(--font-bebas-neue), Manrope, sans-serif'
 
 const SERVICES = [
-  { href: '/ceramic-coating', name: 'Ceramic Coating', blurb: 'Gtechniq Crystal Serum Ultra — gloss, hydrophobicity, and UV protection. Up to a 9-year warranty.' },
+  { href: '/ceramic-coating', name: 'Ceramic Coating', blurb: 'CCI Pro, Advance and Revolution ceramic coatings from $1,000 — gloss, water beading and UV protection for up to 6+ years.' },
   { href: '/paint-protection-film', name: 'Paint Protection Film', blurb: 'XPEL self-healing film against rock chips and road debris. Computer-cut, 10-year warranty.' },
   { href: '/paint-correction', name: 'Paint Correction', blurb: 'Multi-stage machine polishing that removes swirls and oxidation — the foundation of every install.' },
 ]

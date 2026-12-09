@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: '/zd-mentality',
   title: 'ZD Mentality — Zero Defects ATL',
   description:
-    'The philosophy behind the name, and the story of Chris Kessler and Zero Defects ATL — Braselton&rsquo;s XPEL and Gtechniq Crystal Serum Ultra accredited installer.',
+    'The philosophy behind the name, and the story of Chris Kessler and Zero Defects ATL — Braselton&rsquo;s CCI Certified Pro and XPEL Authorized installer.',
   keywords: [
     'Zero Defects philosophy',
     'about Zero Defects ATL',
@@ -123,16 +123,17 @@ export default function ZdMentalityPage() {
         {/* Pull-quote */}
         <div style={{ borderLeft: `3px solid ${BLUE}`, paddingLeft: 22, margin: '34px 0' }}>
           <p style={{ fontFamily: DISPLAY, fontWeight: 800, fontSize: 'clamp(22px, 3vw, 32px)', lineHeight: 1.15, color: '#fff', margin: 0 }}>
-            The only Gtechniq Crystal Serum Ultra accredited installer in the area.
+            Every car is done inside our shop. Every step, every time.
           </p>
         </div>
 
         {/* Credentials / clientele / shop */}
         <div>
           <p style={lead}>
-            CK holds two of the most respected credentials in the protective-coatings industry. Zero
-            Defects ATL is an <strong style={strong}>XPEL Authorized Installer</strong> for paint
-            protection film and a{' '}
+            CK holds three of the most respected credentials in the protective-coatings industry. Zero
+            Defects ATL is a <strong style={strong}>CCI Certified Pro Installer</strong> for ceramic
+            coatings, an <strong style={strong}>XPEL Authorized Installer</strong> for paint
+            protection film, and a{' '}
             <strong style={strong}>Gtechniq Crystal Serum Ultra Accredited Installer</strong>. These
             aren&rsquo;t handed out for showing up to a class &mdash; they require factory training,
             documented application standards, and ongoing accountability to the manufacturer. When CK

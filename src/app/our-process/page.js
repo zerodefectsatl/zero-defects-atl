@@ -35,8 +35,8 @@ const steps = [
     num: '03',
     title: 'Application',
     sub: 'Climate-controlled. Dust-free. The way it has to be done.',
-    body: 'Ceramic coating or PPF gets installed in our dedicated bay — temperature-controlled, lit for inspection, sealed against dust. Gtechniq Crystal Serum Ultra is applied in dual layers (10H base, 7H topper) by an accredited installer. XPEL film is laid using computer-cut templates for perfect panel-by-panel fitment. We don’t install in your driveway. We don’t cut corners with bulk film. That’s why the warranties hold up.',
-    detail: 'Crystal Serum Ultra requires Gtechniq accreditation to install. We have it.',
+    body: 'Ceramic coating or PPF gets installed in our dedicated bay — temperature-controlled, lit for inspection, sealed against dust. CCI coatings are applied by a CCI Certified Pro Installer, and Gtechniq Crystal Serum Ultra in dual layers by an accredited installer. XPEL film is laid using computer-cut templates for perfect panel-by-panel fitment. We don’t install in your driveway. We don’t cut corners with bulk film. That’s why the warranties hold up.',
+    detail: 'CCI and Gtechniq both require certification to install their pro coatings. We have both.',
   },
   {
     num: '04',

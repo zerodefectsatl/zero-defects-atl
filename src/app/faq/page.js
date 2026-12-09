@@ -27,11 +27,11 @@ const sections = [
     items: [
       {
         q: 'Which ceramic coating is right for my car?',
-        a: 'For daily-driven cars in Georgia weather, CCI Pro (up to 3 yrs, from $1,000), CCI Advance (3–5 yrs) or CCI Revolution (6+ yrs) hit the sweet spot of cost and durability. For exotics, weekend cars, or anything you want to keep for a long time, Gtechniq Crystal Serum Ultra is the pinnacle — a dual-layer 10H/7H system with a 9-year warranty, rated from −40°C to +250°C. We walk through your goals on the consultation call before recommending.',
+        a: 'For daily-driven cars in Georgia weather, CCI Pro (up to 3 yrs, from $1,000), CCI Advance (3–5 yrs) or CCI Revolution (6+ yrs) hit the sweet spot of cost and durability. For exotics, weekend cars, or anything you want to keep for a long time, CCI Revolution (6+ yrs) is our top pick. Gtechniq Crystal Serum Ultra (9-year warranty) is also available. We walk through your goals on the consultation call before recommending.',
       },
       {
         q: 'How long does each ceramic coating last?',
-        a: 'Gtechniq Crystal Serum Ultra: 9-year warranty. CCI Revolution: 6+ years. CCI Advance: 3–5 years. CCI Pro: up to 3 years. Real-world longevity depends on wash habits, parking environment (garage vs outdoor), and annual maintenance. We provide aftercare instructions with every install.',
+        a: 'CCI Revolution: 6+ years. CCI Advance: 3–5 years. CCI Pro: up to 3 years. Gtechniq Crystal Serum Ultra: 9-year warranty. Real-world longevity depends on wash habits, parking environment (garage vs outdoor), and annual maintenance. We provide aftercare instructions with every install.',
       },
       {
         q: 'Which PPF packages do you install?',

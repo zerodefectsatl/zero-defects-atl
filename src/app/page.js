@@ -102,13 +102,13 @@ const coatingServices = [
     num: '04',
     brand: 'Gtechniq',
     name: 'Crystal Serum Ultra',
-    tag: 'Accredited Installer · Only Shop in the Area',
-    desc: 'The absolute best in ceramic protection. Dual-layer 10H/7H system delivers swirl resistance no 9H coating can match — rated from −40°C to +250°C.',
+    tag: 'Accredited Installer',
+    desc: 'Gtechniq\'s dual-layer 10H/7H system, rated from −40°C to +250°C and backed by a 9-year warranty.',
     features: [
       'Paint · Windows · Wheels · Calipers · Trim',
       'Full wash, decontamination & clay bar included',
       'Paint correction included',
-      'Accredited installer — only shop in the area',
+      'Gtechniq accredited installer',
     ],
     pricing: [
       { label: 'Small Cars', price: '$2,500' },
@@ -165,8 +165,8 @@ const processSteps = [
 
 const trustPoints = [
   {
-    title: 'Gtechniq Accredited',
-    desc: 'Certified for Crystal Serum Ultra — the highest tier of ceramic protection, with professional warranty.',
+    title: 'CCI Certified Pro',
+    desc: 'Certified CCI Pro Installer — professional ceramic coatings from $1,000 with up to 6+ years of protection.',
   },
   {
     title: 'XPEL Authorized',
@@ -323,7 +323,7 @@ export default function Home() {
               <div className="zd-svc-card2__head">
                 <span className="zd-svc-card2__num">01</span>
                 <h3 className="zd-svc-card2__title">Ceramic Coatings</h3>
-                <span className="zd-svc-card2__meta">Two Premium Brands · One Elite Shop</span>
+                <span className="zd-svc-card2__meta">CCI Certified Pro Installer · From $1,000</span>
               </div>
               <div className="zd-coat-grid">
                 {coatingServices.map((svc) => (
@@ -580,12 +580,12 @@ export default function Home() {
               <p>Some standards don&rsquo;t have a middle ground. You either meet them or you don&rsquo;t. That&rsquo;s the philosophy Chris Kessler built a career on.</p>
               <p>CK has been in this industry professionally since 2008 — nearly his entire professional life. He didn&rsquo;t come up in a dealership detail bay. His experience runs deeper: hands-on work with professional race teams, where the relationship between surface preparation and performance is literal, not theoretical. Motorsport sharpens your eye. When you&rsquo;ve worked on cars that run at Road Atlanta, you stop tolerating imperfection — you develop a standard, and you hold to it.</p>
               <p>Zero Defects ATL is based in Braselton, Georgia — minutes from Road Atlanta, one of the most respected road courses in North America. This is Northeast Georgia: a region where exotic, luxury, and performance vehicles are part of everyday life, and where the people who own them expect more than an average shop can deliver.</p>
-              <p>CK holds three of the most respected credentials in the protective coatings industry — a <strong>CCI Certified Pro Installer</strong>, an <strong>XPEL Authorized Installer</strong> for paint protection film, and a <strong>Gtechniq Crystal Serum Ultra Accredited Installer</strong>. These require factory training, documented application standards, and ongoing accountability to the manufacturer. When CK puts his name on a job, those credentials are on the line with it.</p>
+              <p>CK holds three of the most respected credentials in the protective coatings industry — a <strong>CCI Certified Pro Installer</strong> for ceramic coatings, an <strong>XPEL Authorized Installer</strong> for paint protection film, and a <strong>Gtechniq Crystal Serum Ultra Accredited Installer</strong>. These require factory training, documented application standards, and ongoing accountability to the manufacturer. When CK puts his name on a job, those credentials are on the line with it.</p>
               <p>The vehicles that come through reflect that standard: Ferraris, Porsches, Lamborghinis, McLarens, Aston Martins — owners who understand exactly what their car is worth, and what it takes to protect it properly.</p>
               <p>This has never been a volume shop. CK oversees every vehicle, every step. Some shops measure their week by how many cars they turn over. Zero Defects measures it by whether each car leaves better than its owner expected.</p>
             </div>
             <aside className="zd-about-aside" data-reveal data-reveal-delay="1">
-              <blockquote className="zd-about-quote">&ldquo;The only Gtechniq Crystal Serum Ultra accredited installer in the area.&rdquo;</blockquote>
+              <blockquote className="zd-about-quote">&ldquo;Every car is done inside our shop. Every step, every time.&rdquo;</blockquote>
               <div className="zd-about-creds">
                 <div className="zd-about-cred"><span className="zd-about-cred__k">CCI</span><span className="zd-about-cred__v">Certified Pro Installer</span></div>
                 <div className="zd-about-cred"><span className="zd-about-cred__k">XPEL</span><span className="zd-about-cred__v">Authorized Installer</span></div>
