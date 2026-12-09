@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import MorphLogo from '@/components/MorphLogo'
+import TopNav from '@/components/TopNav'
 import Footer from '@/components/Footer'
 import { BUSINESS, SERVICE_AREAS, serviceJsonLd } from '@/lib/seo'
 
@@ -49,6 +50,7 @@ export default function ServiceLanding({
   return (
     <main className="tile-page">
       <MorphLogo />
+      <TopNav />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="tile-lock">

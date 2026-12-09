@@ -706,7 +706,7 @@ export default function Home() {
           </div>
 
           <nav style={{ display: 'flex', gap: '24px', flexWrap: 'wrap' }}>
-            {[['#services', 'Services'], ['#work', 'Our Work'], ['#process', 'Process'], ['#about', 'About'], ['#contact', 'Contact']].map(([href, label]) => (
+            {[['#services', 'Services'], ['/guides', 'Guides'], ['/marine', 'Marine'], ['/aviation', 'Aviation'], ['/rv', 'RV'], ['/gallery', 'Gallery'], ['/faq', 'FAQ'], ['#contact', 'Contact']].map(([href, label]) => (
               <a key={href} href={href} style={{ fontFamily: 'var(--font-barlow-cond), sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '2px', textTransform: 'uppercase', color: 'rgba(240,244,248,0.4)', textDecoration: 'none' }}>{label}</a>
             ))}
             <a href="https://instagram.com/zerodefectsatl" target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--font-barlow-cond), sans-serif', fontSize: '12px', fontWeight: 600, letterSpacing: '2px', textTransform: 'uppercase', color: 'rgba(240,244,248,0.4)', textDecoration: 'none' }}>Instagram</a>

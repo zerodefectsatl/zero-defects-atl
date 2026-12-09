@@ -1,3 +1,4 @@
+import TopNav from '@/components/TopNav'
 import MorphLogo from '@/components/MorphLogo'
 
 /**
@@ -10,6 +11,7 @@ export default function TilePage({ jsonLd, children }) {
   return (
     <main className="tile-page">
       <MorphLogo />
+      <TopNav />
       {jsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       )}
