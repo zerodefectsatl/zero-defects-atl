@@ -100,16 +100,19 @@ const ppfPackages = [
   {
     name: 'Full Front End',
     tag: 'Most Popular',
+    price: 'Starting at $2,000',
     desc: 'Full Hood, Front Fenders, Bumper, Mirrors, Headlights — Our most popular package shields all major impact areas from rock chips and road rash.',
   },
   {
     name: 'Track Pack',
     tag: 'Track Ready',
+    price: 'Starting at $2,750',
     desc: 'Full Hood, Front Fenders, Bumper, Mirrors, Headlights, A Pillar & 1/4 Roof, Rocker Panels — Track focused protection for the most capable vehicle.',
   },
   {
     name: 'Full Vehicle',
     tag: 'Total Protection',
+    price: 'Starting at $6,500 gloss · $7,000 Stealth',
     desc: 'Every painted panel covered. The only choice for exotics, collectors, and anyone who refuses to compromise.',
   },
 ]
@@ -351,7 +354,8 @@ export default function Home() {
                       <h4 className="zd-pkg__name">{pkg.name}</h4>
                       <div className="zd-pkg__tag">{pkg.tag}</div>
                       <p className="zd-pkg__desc">{pkg.desc}</p>
-                      <a href="tel:4044063355" className="zd-pkg__cta">Call for Pricing →</a>
+                      <div className="zd-pkg__price">{pkg.price}</div>
+                      <a href="tel:4044063355" className="zd-pkg__cta">Call for an Exact Quote →</a>
                     </div>
                   ))}
                 </div>

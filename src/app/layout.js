@@ -142,7 +142,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Full Front End',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Full hood, front fenders, bumper, mirrors, headlights. Our most popular package — shields all major impact areas from rock chips and road rash. XPEL Ultimate Plus or Stealth, 10-year warranty. Call for pricing.',
+                  'Full hood, front fenders, bumper, mirrors, headlights. Our most popular package — shields all major impact areas from rock chips and road rash. XPEL Ultimate Plus or Stealth, 10-year warranty. Starting at $2,000.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2000,
+                priceCurrency: 'USD',
+                description: 'Starting at $2,000; final price depends on the vehicle',
               },
             },
             {
@@ -152,7 +158,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Track Pack',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Full hood, front fenders, bumper, mirrors, headlights, A-pillars & 1/4 roof, rocker panels. Track-focused protection for the most capable vehicles. 10-year warranty. Call for pricing.',
+                  'Full hood, front fenders, bumper, mirrors, headlights, A-pillars & 1/4 roof, rocker panels. Track-focused protection for the most capable vehicles. 10-year warranty. Starting at $2,750.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 2750,
+                priceCurrency: 'USD',
+                description: 'Starting at $2,750; final price depends on the vehicle',
               },
             },
             {
@@ -162,7 +174,13 @@ const jsonLd = [
                 name: 'XPEL PPF — Full Vehicle',
                 url: `${siteUrl}/paint-protection-film`,
                 description:
-                  'Every painted panel covered in XPEL Ultimate Plus (gloss) or Stealth (matte) self-healing film. 10-year warranty. Call for pricing.',
+                  'Every painted panel covered in XPEL Ultimate Plus (gloss) or Stealth (matte) self-healing film. 10-year warranty. Starting at $6,500 in gloss or $7,000 in Stealth.',
+              },
+              priceSpecification: {
+                '@type': 'PriceSpecification',
+                minPrice: 6500,
+                priceCurrency: 'USD',
+                description: 'Gloss from $6,500 · Stealth from $7,000; final price depends on the vehicle',
               },
             },
           ],
@@ -241,6 +259,14 @@ const jsonLd = [
         acceptedAnswer: {
           '@type': 'Answer',
           text: 'Gtechniq Crystal Serum Ultra starts at $1,500 for small cars, $1,750 for medium, and $2,000 for large vehicles, and includes a 9-year warranty. CCI Revolution and Advance pricing is available by quote. Call 404-406-3355 for a custom estimate.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How much does paint protection film (PPF) cost in Braselton, GA?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'XPEL PPF at Zero Defects ATL starts at $2,000 for a Full Front End, $2,750 for the Track Pack, and $6,500 for a full vehicle in gloss ($7,000 in XPEL Stealth satin). Final price depends on the vehicle. Call or text 404-406-3355 for an exact quote.',
         },
       },
       {
