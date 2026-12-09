@@ -1494,3 +1494,14 @@ body {
 
 /* anchor offset under the fixed navbar */
 #ceramic-coating, #ppf, #paint-correction { scroll-margin-top: 90px; }
+
+/* Homepage specialty tiles (Marine · Aviation · RV) */
+.zd-spec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.zd-spec-tile { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; text-decoration: none; color: #fff; background: #171717; }
+.zd-spec-tile img { transition: transform 0.5s ease; }
+.zd-spec-tile:hover img { transform: scale(1.04); }
+.zd-spec-tile__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.82) 100%); }
+.zd-spec-tile__text { position: absolute; left: 18px; right: 18px; bottom: 16px; display: flex; flex-direction: column; gap: 4px; }
+.zd-spec-tile__text strong { font-size: 20px; font-weight: 800; letter-spacing: 0.3px; }
+.zd-spec-tile__text span { font-size: 13px; color: rgba(255,255,255,0.75); }
+@media (max-width: 760px) { .zd-spec-grid { grid-template-columns: 1fr; } }

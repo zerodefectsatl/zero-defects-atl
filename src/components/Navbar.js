@@ -17,6 +17,7 @@ export default function Navbar() {
     { label: 'Ceramic Coating', href: '/#ceramic-coating' },
     { label: 'PPF', href: '/#ppf' },
     { label: 'Paint Correction', href: '/#paint-correction' },
+    { label: 'Marine · Aviation · RV', href: '/#specialty' },
   ]
 
   return (
