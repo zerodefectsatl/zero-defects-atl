@@ -27,7 +27,7 @@ const jsonLd = [
     '@type': ['LocalBusiness', 'AutoBodyShop'],
     name: 'Zero Defects ATL',
     description:
-      'Gtechniq Crystal Serum Ultra accredited, XPEL authorized and CCI certified installer in Braselton, GA. Ceramic coatings, XPEL paint protection film (PPF), and paint correction for exotic, luxury and performance vehicles across Northeast Atlanta.',
+      'CCI Certified Pro, XPEL Authorized and Gtechniq accredited installer in Braselton, GA. Ceramic coatings, XPEL paint protection film (PPF), and paint correction for exotic, luxury and performance vehicles across Northeast Atlanta.',
     url: siteUrl,
     telephone: '+14044063355',
     image: `${siteUrl}/images/gallery/IMG_9517.jpeg`,
@@ -226,15 +226,16 @@ const jsonLd = [
       ],
     },
     hasCredential: [
-      { '@type': 'EducationalOccupationalCredential', name: 'Gtechniq Crystal Serum Ultra Accredited Installer' },
-      { '@type': 'EducationalOccupationalCredential', name: 'XPEL Authorized Installer' },
       { '@type': 'EducationalOccupationalCredential', name: 'CCI Certified Pro Installer' },
+      { '@type': 'EducationalOccupationalCredential', name: 'XPEL Authorized Installer' },
+      { '@type': 'EducationalOccupationalCredential', name: 'Gtechniq Crystal Serum Ultra Accredited Installer' },
     ],
     knowsAbout: [
       'Ceramic coating',
       'Paint protection film',
       'XPEL Ultimate Plus',
       'XPEL Stealth matte PPF',
+      'CCI ceramic coatings',
       'Gtechniq Crystal Serum Ultra',
       'Paint correction',
       'Exotic and performance car paint care',
@@ -263,7 +264,7 @@ const jsonLd = [
         name: 'How long does ceramic coating last?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Ceramic coating longevity depends on the product. Gtechniq Crystal Serum Ultra carries a 9-year warranty and is rated for extreme conditions from −40°C to +250°C. CCI Revolution provides 6+ years of protection, and CCI Advance provides 3–5 years.',
+          text: 'Ceramic coating longevity depends on the product. CCI Revolution provides 6+ years of protection, CCI Advance 3–5 years, and CCI Pro up to 3 years. Gtechniq Crystal Serum Ultra is also available with a 9-year warranty.',
         },
       },
       {
@@ -314,7 +315,7 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
   title: 'PPF & Ceramic Coating in Atlanta, GA | Zero Defects ATL',
   description:
-    'PPF & ceramic coating for metro Atlanta, GA. Gtechniq-accredited, XPEL-authorized installer in Braselton. Paint correction included — get a free quote.',
+    'PPF & ceramic coating for metro Atlanta, GA. CCI Certified Pro & XPEL Authorized installer in Braselton. Coatings from $1,000 — get a free quote.',
   keywords: [
     'ceramic coating Braselton GA',
     'PPF installer near Gainesville',
@@ -322,6 +323,7 @@ export const metadata = {
     'ceramic coating near Cumming',
     'paint protection film Atlanta',
     'XPEL installer Braselton',
+    'CCI ceramic coating installer',
     'Gtechniq installer Georgia',
     'paint correction Atlanta',
     'auto detailing Braselton GA',
@@ -337,7 +339,7 @@ export const metadata = {
   openGraph: {
     title: 'PPF & Ceramic Coating in Atlanta, GA | Zero Defects ATL',
     description:
-      'PPF & ceramic coating for metro Atlanta, GA. Gtechniq-accredited, XPEL-authorized installer in Braselton. Paint correction included — get a free quote.',
+      'PPF & ceramic coating for metro Atlanta, GA. CCI Certified Pro & XPEL Authorized installer in Braselton. Coatings from $1,000 — get a free quote.',
     url: siteUrl,
     siteName: 'Zero Defects ATL',
     locale: 'en_US',
@@ -355,7 +357,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'PPF & Ceramic Coating in Atlanta, GA | Zero Defects ATL',
     description:
-      'PPF & ceramic coating for metro Atlanta, GA. Gtechniq-accredited, XPEL-authorized installer in Braselton. Paint correction included — get a free quote.',
+      'PPF & ceramic coating for metro Atlanta, GA. CCI Certified Pro & XPEL Authorized installer in Braselton. Coatings from $1,000 — get a free quote.',
     images: ['/images/gallery/IMG_9517.jpeg'],
   },
 }

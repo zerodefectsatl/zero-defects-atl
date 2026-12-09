@@ -100,7 +100,7 @@ export default function IgLinksPage() {
       </nav>
 
       <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.3)', textAlign: 'center', marginTop: 40 }}>
-        XPEL authorized · Gtechniq Crystal Serum Ultra accredited
+        CCI Certified Pro · XPEL authorized
       </p>
     </main>
   )

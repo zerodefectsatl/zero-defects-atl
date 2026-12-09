@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     path: `/service-areas/${slug}`,
     title: `Ceramic Coating & PPF in ${city.name}, GA | Zero Defects ATL`,
-    description: `Gtechniq-accredited ceramic coating, XPEL PPF & paint correction serving ${city.name}, GA — from our Braselton studio. Get a free quote today.`,
+    description: `CCI-certified ceramic coating, XPEL PPF & paint correction serving ${city.name}, GA — from our Braselton studio. Get a free quote today.`,
     keywords: [
       `ceramic coating ${city.name} GA`,
       `PPF ${city.name}`,
