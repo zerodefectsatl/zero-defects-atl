@@ -397,6 +397,31 @@ export default function Home() {
               <a href="tel:4044063355" className="zd-cta-solid">Contact for Pricing</a>
             </div>
 
+            {/* 04 — Specialty: Marine · Aviation · RV */}
+            <div id="specialty" className="zd-svc-card2" data-reveal>
+              <div className="zd-svc-card2__head">
+                <span className="zd-svc-card2__num">04</span>
+                <h3 className="zd-svc-card2__title">Marine · Aviation · RV</h3>
+                <span className="zd-svc-card2__meta">CCI Trident · Boats In-Shop · Aircraft In Your Hangar</span>
+              </div>
+              <div className="zd-spec-grid">
+                {[
+                  { href: '/marine', img: '/images/marine/nautique-8954.jpg', alt: 'Super Air Nautique wake boat in the Zero Defects ATL shop', title: 'Marine', sub: 'Boat ceramic coating & PPF — done in our shop' },
+                  { href: '/aviation', img: '/images/gallery/IMG_0196.jpeg', alt: 'Cirrus aircraft in its hangar', title: 'Aviation', sub: 'Aircraft coating — we come to your hangar' },
+                  { href: '/rv', img: '/images/gallery/IMG_9517.jpeg', alt: 'Inside the Zero Defects ATL shop', title: 'RV', sub: 'Motorhome, trailer & van coating' },
+                ].map((s) => (
+                  <a key={s.href} href={s.href} className="zd-spec-tile">
+                    <Image src={s.img} alt={s.alt} fill sizes="(max-width: 760px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
+                    <span className="zd-spec-tile__shade" />
+                    <span className="zd-spec-tile__text">
+                      <strong>{s.title} →</strong>
+                      <span>{s.sub}</span>
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+
           </div>
         </div>
       </section>

@@ -61,6 +61,36 @@ const services = [
     cta: 'Get a Correction Quote',
     slug: '/paint-correction',
   },
+  {
+    rank: '04',
+    name: 'Marine',
+    subtitle: 'CCI Trident · Done In Our Shop',
+    desc: 'Ceramic coating, gelcoat and metal-flake correction, and clear PPF for wake boats and trailerable boats from Lake Lanier. Trailer it in — every boat is done inside our Braselton shop.',
+    features: ['CCI Trident marine coating', 'Gelcoat & metal-flake correction', 'PPF on bow, keel & roller contact points', 'Vinyl seat protection'],
+    img: '/images/marine/nautique-8954.jpg',
+    cta: 'Get a Boat Quote',
+    slug: '/marine',
+  },
+  {
+    rank: '05',
+    name: 'Aviation',
+    subtitle: 'Mobile · We Come To Your Hangar',
+    desc: 'Paint correction and ceramic coating for piston singles and light aircraft, done in your hangar at North Georgia airports within driving distance of Braselton.',
+    features: ['In-hangar service', 'Oxidation & haze correction', 'Easier bug and exhaust clean-up', 'Gainesville, Jefferson, Winder, Lawrenceville, Athens'],
+    img: '/images/gallery/IMG_0197.jpeg',
+    cta: 'Get an Aircraft Quote',
+    slug: '/aviation',
+  },
+  {
+    rank: '06',
+    name: 'RV',
+    subtitle: 'CCI Trident · Motorhomes, Trailers & Vans',
+    desc: 'Stop chalking and black streaks. We correct oxidized fiberglass and gelcoat and protect the whole rig with CCI Trident, plus optional PPF on the front cap.',
+    features: ['CCI Trident RV coating', 'Fiberglass oxidation correction', 'Front-cap PPF', 'Motorhomes, fifth wheels, trailers, vans'],
+    img: '/images/gallery/IMG_9517.jpeg',
+    cta: 'Get an RV Quote',
+    slug: '/rv',
+  },
 ]
 
 export default function ServicesPage() {
