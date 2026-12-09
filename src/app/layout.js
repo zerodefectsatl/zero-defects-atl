@@ -229,7 +229,7 @@ const jsonLd = [
             '@type': 'Service',
             name: 'Boat Ceramic Coating & PPF',
             url: `${siteUrl}/marine`,
-            description: 'Ceramic coating, gelcoat correction and clear PPF for wake boats and trailerable boats from Lake Lanier. Done inside the Braselton shop. Quoted per boat.',
+            description: 'CCI Trident marine ceramic coating, gelcoat correction and clear PPF for wake boats and trailerable boats from Lake Lanier. Done inside the Braselton shop. Quoted per boat.',
           },
         },
         {
@@ -247,7 +247,7 @@ const jsonLd = [
             '@type': 'Service',
             name: 'RV Ceramic Coating',
             url: `${siteUrl}/rv`,
-            description: 'Ceramic coating, fiberglass oxidation correction and front-cap PPF for motorhomes, travel trailers, fifth wheels and camper vans. Quoted by length and condition.',
+            description: 'CCI Trident ceramic coating, fiberglass oxidation correction and front-cap PPF for motorhomes, travel trailers, fifth wheels and camper vans. Quoted by length and condition.',
           },
         },
       ],
